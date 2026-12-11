@@ -58,6 +58,3 @@ and making sure header() calls run before any HTML output. I learned that most
 of the effort in authentication goes into making it secure rather than making
 it work and making sure its actually secure
 
-NOTE
-Submitted under finals-week time constraints, so the project has not been fully
-tested end to end.
