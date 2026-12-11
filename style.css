@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center;
+    justify-content: center; font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%); padding: 20px;
+}
+.card {
+    width: 100%; max-width: 400px; background: #fff; padding: 32px 28px;
+    border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
+h2 { margin: 0 0 6px; color: #224abe; font-size: 24px; }
+.subtitle { margin: 0 0 20px; font-size: 13px; color: #7a7a7a; }
+label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; color: #333; }
+input[type="text"], input[type="password"] {
+    width: 100%; padding: 11px 12px; margin-bottom: 16px;
+    border: 1px solid #cfd4dc; border-radius: 6px; font-size: 14px;
+}
+input:focus { outline: none; border-color: #4e73df; box-shadow: 0 0 0 3px rgba(78,115,223,.18); }
+button, .btn {
+    display: inline-block; width: 100%; padding: 11px; border: none; border-radius: 6px;
+    background: #4e73df; color: #fff; font-size: 15px; font-weight: 600;
+    text-align: center; text-decoration: none; cursor: pointer;
+}
+button:hover, .btn:hover { background: #224abe; }
+.btn-danger { background: #e74a3b; }
+.btn-danger:hover { background: #c0392b; }
+.alert {
+    background: #fdecea; color: #b71c1c; border-left: 4px solid #e74a3b;
+    padding: 10px 12px; border-radius: 4px; margin-bottom: 16px; font-size: 14px;
+}
+.welcome { font-size: 17px; color: #333; margin: 0 0 8px; }
